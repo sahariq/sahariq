@@ -50,6 +50,23 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### ✦ [HisaabAI](https://github.com/sahariq/hisaab-ai)
+<sub>FINTECH · SHARIAH-COMPLIANT INVESTING</sub>
+
+A Pakistan Stock Exchange portfolio tracker that screens every holding against the **six KMI-30 Shariah tests** (debt, non-compliant income, liquidity and more) and turns dividends from doubtful or haram stocks into a **purification amount** to give to charity. A markets view with a live ticker, a KMI-30 index chart and per-stock sparklines sits alongside an **AI analyst grounded in your own portfolio**, protected by layered prompt-injection defences. Ships with **114 automated tests**, Docker Compose and CI.
+
+<p align="center">
+  <a href="https://github.com/sahariq/hisaab-ai"><img src="https://raw.githubusercontent.com/sahariq/hisaab-ai/master/docs/screenshots/dashboard.png" width="49%" alt="HisaabAI dashboard: KMI-30 index chart, portfolio value by Shariah status and biggest moves" /></a>
+  <a href="https://github.com/sahariq/hisaab-ai"><img src="https://raw.githubusercontent.com/sahariq/hisaab-ai/master/docs/screenshots/shariah-check.png" width="49%" alt="HisaabAI Shariah check: portfolio compliance and a stock screened against the KMI tests" /></a>
+</p>
+
+<sub>`React` `Tailwind` `Node.js` `Express` `PostgreSQL` `Redis` `Socket.io` `LLM` `Docker` `GitHub Actions`</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ✦ [Aegis](https://github.com/sahariq/Aegis)
