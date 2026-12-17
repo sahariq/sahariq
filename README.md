@@ -62,7 +62,8 @@ A Pakistan Stock Exchange portfolio tracker that screens every holding against t
   <a href="https://github.com/sahariq/hisaab-ai"><img src="https://raw.githubusercontent.com/sahariq/hisaab-ai/master/docs/screenshots/shariah-check.png" width="49%" alt="HisaabAI Shariah check: portfolio compliance and a stock screened against the KMI tests" /></a>
 </p>
 
-<sub>`React` `Tailwind` `Node.js` `Express` `PostgreSQL` `Redis` `Socket.io` `LLM` `Docker` `GitHub Actions`</sub>
+<sub>`React` `Tailwind` `Node.js` `Express` `PostgreSQL` `Redis` `Socket.io` `LLM` `Docker` `GitHub Actions`</sub><br/>
+<sub>🌐 [Live demo](https://hisaabai-web.onrender.com) (demo account built in)</sub>
 
 </td>
 </tr>
